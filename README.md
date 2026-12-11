@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-b12 Labs is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://b12-labs.com/
+b12 Labs provides an AI‑powered chemical synthesis platform that enables scientists to plan complex synthetic routes, design experiments, and automate laboratory workflows. The service combines advanced machine learning with a user‑friendly interface to accelerate drug discovery and materials research, offering tools for reaction prediction, pathway optimization, and data management across the entire lab process.
+
+**Areas:** Company · AI · Chemistry · LabAutomation · DrugDiscovery
+
+## b12 Labs on APIs.io
+
+Everything profiled for b12 Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/b12-labs/](https://apis.io/providers/b12-labs/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [b12 Labs Capabilities API](https://apis.io/apis/b12-labs/b12-labs-capabilities-api/) — The Capabilities API from b12 Labs, for capabilities.
+- [b12 Labs Credits API](https://apis.io/apis/b12-labs/b12-labs-credits-api/) — The Credits API from b12 Labs, for credits.
+- [b12 Labs Health API](https://apis.io/apis/b12-labs/b12-labs-health-api/) — The Health API from b12 Labs, for health.
+- [b12 Labs Ready API](https://apis.io/apis/b12-labs/b12-labs-ready-api/) — The Ready API from b12 Labs, for ready.
+- [b12 Labs Route Searches API](https://apis.io/apis/b12-labs/b12-labs-route-searches-api/) — The Route Searches API from b12 Labs, for route searches.
+- [b12 Labs Synthesis Campaigns API](https://apis.io/apis/b12-labs/b12-labs-synthesis-campaigns-api/) — The Synthesis Campaigns API from b12 Labs, for synthesis campaigns.
+- [b12 Labs Usage API](https://apis.io/apis/b12-labs/b12-labs-usage-api/) — The Usage API from b12 Labs, for usage.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [b12 Labs Agentic Access](https://apis.io/agentic-access/b12-labs/b12-labs-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PublicApiCapabilitiesResponse](https://apis.io/schemas/b12-labs/b12-labs-public-api-capabilities-response/)
+- [RouteSearchCreateRequest](https://apis.io/schemas/b12-labs/b12-labs-route-search-create-request/)
+- [RouteSearchRoutesResponse](https://apis.io/schemas/b12-labs/b12-labs-route-search-routes-response/)
+- [RouteSearchStatusResponse](https://apis.io/schemas/b12-labs/b12-labs-route-search-status-response/)
+- [SubmitSynthesisCampaignInput](https://apis.io/schemas/b12-labs/b12-labs-submit-synthesis-campaign-input/)
+- [SubmitSynthesisCampaignSuccess](https://apis.io/schemas/b12-labs/b12-labs-submit-synthesis-campaign-success/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [B12 Labs Context](https://apis.io/jsonld/b12-labs/b12-labs-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [b12 Labs API Rules](https://apis.io/rules/b12-labs/b12-labs-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [b12 Labs Authentication](https://apis.io/security/b12-labs/b12-labs-authentication/)
+- [b12 Labs Domain Security](https://apis.io/security/b12-labs/b12-labs-domain-security/)
+- [b12 Labs Vulnerability Disclosure](https://apis.io/security/b12-labs/b12-labs-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://b12-labs.com/)
+- [Documentation](https://b12-labs.com/docs/cobalt-mcp/)
+- [API reference](https://b12-labs.com/llms.txt)
+- [Support](https://b12-labs.com/support)
+- [Blog](https://b12-labs.com/blog)
+- [Terms of service](https://b12-labs.com/terms)
+- [Privacy policy](https://b12-labs.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 48.5** — developing · rubric 0.34.0 · scored 2026-12-10
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 62.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 41.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 64.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/b12-labs/](https://apis.io/providers/b12-labs/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for b12 Labs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/b12-labs/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
